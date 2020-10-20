@@ -138,13 +138,13 @@
     <td class="tg-0pky">Nice</td>
   </tr>
   <tr>
-    <th class="tg-0pky">5. Поиск</th>
-    <th class="tg-0pky">Использование разных регистров</th>
-    <th class="tg-0pky">С любого места на сайте, нажать поле поиска</th>
-    <th class="tg-0pky">Ввести "ПылЕсоС" или "ПЫЛЕСОС", нажать на лупу или ввод.</th>
-    <th class="tg-0pky">товар под названием "Пылесос" всё равно найдется.</th>
-    <th class="tg-0pky">as expected</th>
-    <th class="tg-0pky">nice</th>
+    <td class="tg-0pky">5. Поиск</td>
+    <td class="tg-0pky">Использование разных регистров</td>
+    <td class="tg-0pky">С любого места на сайте, нажать поле поиска</td>
+    <td class="tg-0pky">Ввести "ПылЕсоС" или "ПЫЛЕСОС", нажать на лупу или ввод.</td>
+    <td class="tg-0pky">товар под названием "Пылесос" всё равно найдется.</td>
+    <td class="tg-0pky">as expected</td>
+    <td class="tg-0pky">nice</td>
   </tr>
   <tr>
     <td class="tg-0pky"></td>
